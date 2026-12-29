@@ -1,0 +1,17 @@
+{
+ "name": "wmb_lnn",
+ "group": "WM_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than the reference",
+ "metric": "test acceleration MSE (rad/s^2)^2",
+ "value": 49.3353,
+ "chance": 221.2721,
+ "first10_loss": 2369.56827,
+ "last10_loss": 42.96943,
+ "gpu_h": 0.005,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-29 12:59",
+ "notes": "Lagrangian Neural Networks (Cranmer et al. 2020): MLP L(q, qd) (softplus), accelerations from the Euler-Lagrange equation (Hessian w.r.t. qd solved by autograd); loss = acceleration MSE; 12000 train / 3000 test states; reference = ridge regression on trigonometric features; 5000 max steps; seed 777"
+}
